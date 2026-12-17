@@ -24,4 +24,4 @@ pip install --force-reinstall --no-deps senpai
 Or switch cleanly: `pip uninstall astro-senpai && pip install senpai`.
 uv is not affected.
 
-Source: <https://github.com/ssc-ai/senpai>
+Source: <https://github.com/sdakit/senpai>

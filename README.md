@@ -1,10 +1,10 @@
 # SENPAI
 
-[![CI](https://github.com/ssc-ai/senpai/actions/workflows/ci.yml/badge.svg)](https://github.com/ssc-ai/senpai/actions/workflows/ci.yml) ![Tests](https://raw.githubusercontent.com/ssc-ai/senpai/main/tests.svg) ![Coverage](https://raw.githubusercontent.com/ssc-ai/senpai/main/coverage.svg)
+[![CI](https://github.com/sdakit/senpai/actions/workflows/ci.yml/badge.svg)](https://github.com/sdakit/senpai/actions/workflows/ci.yml) ![Tests](https://raw.githubusercontent.com/sdakit/senpai/main/tests.svg) ![Coverage](https://raw.githubusercontent.com/sdakit/senpai/main/coverage.svg)
 
 A classic star detector and astrometry tool.
 
-<img src="https://raw.githubusercontent.com/ssc-ai/senpai/main/docs/senpai_logo.png" alt="senpai" width="600"/>
+<img src="https://raw.githubusercontent.com/sdakit/senpai/main/docs/senpai_logo.png" alt="senpai" width="600"/>
 
 SENPAI is built off of the algorithm descriptions in [Gazak et al. 2026, PASP, 138, 014502](https://iopscience.iop.org/article/10.1088/1538-3873/ae2b35/meta). The accepted manuscript is included in this repo: [docs/gazak2026_senpai_pasp.pdf](docs/gazak2026_senpai_pasp.pdf) — see [Citation](#citation) below if you use this software.
 
