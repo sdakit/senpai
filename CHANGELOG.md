@@ -206,7 +206,7 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   storage quantum rather than carrying float32 residue.
 - **The catalog downloader works again.** `SSTR7_GITHUB_REPO` had been blanked
   pending re-hosting, so `sstrc7_management.py` could not fetch anything; the
-  package hosts the catalog at `ssc-ai/sstrc7` and adds partial fetches by
+  package hosts the catalog at `sdakit/sstrc7` and adds partial fetches by
   declination zone, SHA-256 verification, and resumable downloads. Use
   `python -m sstrc7 get --path <dir>`; senpai points at it when the catalog is
   incomplete at startup.
@@ -224,7 +224,7 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ### Fixed
 
 - **`create_app()` crashed on every non-editable install**
-  ([#6](https://github.com/ssc-ai/senpai/issues/6)). Paths in
+  ([#6](https://github.com/sdakit/senpai/issues/6)). Paths in
   `senpai/core/constants.py` were anchored at the repo root, but a wheel ships
   `senpai/` alone — so on a normal `pip`/`uv` install they resolved into
   `site-packages/`, where neither `resources/` nor `tests/` exists. Two

@@ -26,11 +26,11 @@ environment.
 
 On both <https://pypi.org/manage/project/senpai/settings/publishing/> and
 <https://pypi.org/manage/project/astro-senpai/settings/publishing/>, add a
-GitHub publisher with **exactly** these values (`astro-senpai` already has it):
+GitHub publisher with **exactly** these values:
 
 | Field             | Value                |
 | ----------------- | -------------------- |
-| Owner             | `ssc-ai`             |
+| Owner             | `sdakit`             |
 | Repository        | `senpai`             |
 | Workflow name     | `python-publish.yml` |
 | Environment name  | `pypi`               |

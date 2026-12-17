@@ -18,7 +18,7 @@ requires-python = ">=3.11,<3.14"
 dependencies = ["senpai==2.9.2"]
 
 [project.urls]
-Homepage = "https://github.com/ssc-ai/senpai"
+Homepage = "https://github.com/sdakit/senpai"
 "New package" = "https://pypi.org/project/senpai/"
 
 [tool.hatch.build.targets.wheel]
